@@ -21,6 +21,9 @@ ignore = [
     # pin-utils is unmaintained (no vulnerability); only slint-macros → spin_on uses it, at build
     # time; no Slint without it yet (1.18.1 is the newest). ZK-356.
     { id = "RUSTSEC-2026-0441", reason = "build-time only via slint-macros → spin_on; no fixed Slint yet (ZK-356)" },
+    # chrono is unmaintained (no vulnerability); i-slint-core and rxing (codes) use it and offer
+    # no build without it yet. Drop when Slint and rxing move to jiff / time. ZK-360.
+    { id = "RUSTSEC-2026-0543", reason = "unmaintained, no vulnerability; needed by i-slint-core and rxing (ZK-360)" },
 ]
 
 [licenses]
